@@ -1,0 +1,140 @@
+:root {
+    /* Color Palette */
+    --testimonial-bg: #0a0b1e;
+    --testimonial-text-primary: #ffffff;
+    --testimonial-text-secondary: #a0a0b8;
+    --testimonial-accent: #ffffff;
+    --testimonial-image-bg: #f3f4f6;
+
+    /* Spacing */
+    --testimonial-padding: 80px 20px;
+    --testimonial-gap: 60px;
+    --testimonial-border-radius: 20px;
+
+    /* Typography */
+    --font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: #f0f0f0; /* Temporary background for visualization */
+}
+
+.testimonial-section {
+    background-color: var(--testimonial-bg);
+    padding: var(--testimonial-padding);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--testimonial-text-primary);
+}
+
+.testimonial-container {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: var(--testimonial-gap);
+    margin: 0 auto;
+}
+
+/* Left Content Styles */
+.testimonial-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.testimonial-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+    line-height: 1.2;
+    max-width: 400px;
+}
+
+.testimonial-quote-icon {
+    color: var(--testimonial-accent);
+    margin-bottom: 16px;
+    opacity: 1;
+}
+
+.testimonial-quote-icon svg {
+    width: 24px;
+    height: auto;
+}
+
+.testimonial-text {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: var(--testimonial-text-secondary);
+    margin-bottom: 24px;
+    max-width: 480px;
+    font-weight: 400;
+}
+
+.testimonial-author {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.author-name {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--testimonial-text-primary);
+}
+
+.author-role {
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: #6b7280; /* Slightly darker grey for role */
+}
+
+/* Right Image Styles */
+.testimonial-image-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.testimonial-image {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    border-radius: var(--testimonial-border-radius);
+    object-fit: cover;
+    background-color: var(--testimonial-image-bg);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 968px) {
+    .testimonial-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .testimonial-section {
+        padding: 60px 20px;
+    }
+
+    .testimonial-title {
+        font-size: 2rem;
+    }
+
+    .testimonial-image {
+        max-width: 100%;
+    }
+}
